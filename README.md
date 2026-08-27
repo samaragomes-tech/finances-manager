@@ -15,7 +15,7 @@ Este é o meu segundo projeto prático no desenvolvimento web! Criei este organi
 - JavaScript: Lógica por trás dos cálculos matemáticos e atualização dos elementos da tela sem recarregar a página.
 
 ## Relato de Aprendizado (Processo de Desenvolvimento)
-Como iniciante, este projeto foi um grande desafio para mim. Para construir a aplicação do zero, utilizei ativamente documentações da web e estudei diversas videoaulas passo a passo para entender a lógica dos códigos. O processo envolveu muitos testes práticos na base de tentativa e erro, o que me ajudou a compreender como corrigir erros de sintaxe (como fechamento de chaves e o uso correto de funções).  
+Como iniciante, este projeto foi um grande desafio para mim. Para construir a aplicação do zero, utilizei ativamente documentações da web e estudei diversas videoaulas passo a passo para entender a lógica dos códigos. O processo envolveu muitos testes práticos na base de tentativa e erro, o que me ajudou a compreender como corrigir erros de sintaxe (como fechamento de chaves e o uso correto de funções). 
 
 
 A IA funcionou como um instrutor particular: ela me ajudou a entender como conectar o JavaScript ao HTML, como estruturar o armazenamento local (`localStorage`) e como limpar o escopo global do código para deixá-lo mais seguro e profissional. Tenho muito orgulho de ver esse sistema funcionando exatamente como planejei!
