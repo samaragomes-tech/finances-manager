@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ifinanças</title>
+</head>
+<body>
+
+    <main>
+        <h1>Meu Organizador Financeiro</h1>
+
+        <div class="cards-container">
+            <div class="card card-entradas"> 
+                <h3>Entradas</h3>
+                <p class="valor" id="topo-entradas">R$ 0,00</p>
+            </div>
+       
+            <div class="card card-saidas">
+                <h3>Saídas</h3>
+                <p class="valor" id="topo-saidas">R$ 0,00</p>
+            </div>
+
+            <div class="card card-saldo">
+                <h3>Saldo Atual</h3>
+                <p class="valor" id="topo-saldo">R$ 0,00</p>
+            </div>
+        </div>
+
+        <div class="cadastro-form">
+            <h2>Adicionar Lançamento</h2>
+            <form id="form-financeiro">
+                <input type="text" id="descricao" placeholder="Ex: Aluguel, Salário" required>
+                <input type="number" step="0.01" id="valor" placeholder="0,00" required>
+            
+                <select id="tipo">
+                    <option value="entrada">Entrada</option>
+                    <option value="saida">Saída</option>
+                </select>
+
+                <select name="status" id="status">
+                    <option value="pago">🟢 Pago</option>
+                    <option value="pendente">🔴 Pendente</option>
+                </select>
+
+                <button type="submit">Cadastrar</button>
+            </form>
+        </div>
+
+        <div class="historico">
+            <h2>Lançamentos</h2>
+            <ul id="lista-lancamentos">
+            </ul>
+        </div>
+
+        <div class="historico" id="secao-planilha">
+            <h2>Visualizar Planilha</h2>
+            <div style="overflow-x: auto;">
+                <table id="tabela-planilha">
+        <thead>
+            <tr style="background-color: #42865c;">
+                <th style="padding: 8px;">Descrição</th>
+                <th style="padding: 8px;">Valor (R$)</th>
+                <th style="padding: 8px;">Tipo</th>
+                <th style="padding: 8px;">Status</th>
+                <th style="padding: 8px;">Ações</th>
+            </tr>
+        </thead>
+        <tbody id="corpo-tabela-planilha">
+        </tbody>
+             <tfoot style="background-color: #e2e8f0; font-weight: bold;">
+        <tr>
+            <td style="padding: 8px;">TOTAL</td>
+            <td style="padding: 8px;" id="total-tabela-valor">R$ 0,00</td>
+            <td colspan="3"></td>
+    </tfoot>
+</table>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

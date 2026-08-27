@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cards-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 25px 0; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.card {
+    flex: 1;
+    border-radius: 8px;
+    padding: 20px;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    min-width: 100px;
+}
+
+.card h3 {
+     margin: 0 0 10px 0;
+     font-size: 13px;
+     text-transform: uppercase;
+     letter-spacing: 0.5px;
+     opacity: 0.85;
+}
+
+.card .valor {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.card-entradas { background-color: #2ecc71; } 
+.card-saidas { background-color: #e74c3c; }   
+.card-saldo { background-color: #2980b9; }
+
+.cadastro-form{
+    background-color: #ffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+.cadastro-form h2{
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #333;
+    border-bottom: 2px solid #f4f6f9;
+    padding-bottom: 10px;
+}
+
+#form-financeiro{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+#form-financeiro input,
+#form-financeiro select{
+    flex: 1;
+    min-width: 150px;
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #334155;
+    background-color: #fff;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+#form-financeiro input:focus,
+#form-financeiro select:focus {
+    border-color: #2980b9;
+    box-shadow: 0 0 0 3px rgba(41, 128, 185, 0.15);
+}
+
+#form-financeiro #valor {
+    flex: 0.8; 
+}
+
+#form-financeiro button {
+    padding: 12px 24px;
+    background-color: #1e293b; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    min-width: 120px;
+}
+#form-financeiro button:hover {
+    background-color: #334155;
+}
+#tabela-planilha {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: left;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+#tabela-planilha thead tr {
+    background-color: #1e293b; /* Azul escuro igual ao menu */
+    color: #ffffff;
+}
+#tabela-planilha th {
+    padding: 12px 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+#tabela-planilha td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#tabela-planilha tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+#tabela-planilha input,
+#tabela-planilha select {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid transparent; /* Esconde a borda padrão */
+    background: transparent;
+    font-family: inherit;
+    font-size: 14px;
+    color: #334155;
+    border-radius: 4px;
+    box-sizing: border-box;
+    transition: all 0.2s;
+}
+#tabela-planilha input:hover,
+#tabela-planilha select:hover {
+    border-color: #cbd5e1;
+    background-color: #ffffff;
+}
+
+#tabela-planilha input:focus,
+#tabela-planilha select:focus {
+    border-color: #2980b9;
+    background-color: #ffffff;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(41, 128, 185, 0.1);
+}
+#tabela-planilha tfoot {
+    background-color: #e2e8f0;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+#tabela-planilha tfoot td {
+    padding: 14px 12px;
+    border-bottom: none;
+    font-size: 15px;
+}
